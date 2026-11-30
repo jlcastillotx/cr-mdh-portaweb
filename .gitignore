@@ -1,0 +1,13 @@
+.DS_Store
+*.log
+.env
+.env.*
+github_token*
+node_modules/
+.next/
+drupal/vendor/
+drupal/web/core/
+drupal/web/modules/contrib/
+drupal/web/themes/contrib/
+drupal/web/sites/*/files/
+drupal/web/sites/*/settings.local.php
